@@ -10,3 +10,4 @@ elif operação == "$":
     print(f'o resultado da multiplicação é de {valor1 * valor2}')
 elif operação == "/":
     print(f'o resultado da divisão é de {valor1 / valor1}')
+#ache o erro
